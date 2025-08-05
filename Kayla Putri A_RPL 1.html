@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kayla Putri A KELAS 12</title>
+    <style>
+        /* Tema Laut - Warna Biru, Ombak, dan Segar */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #a2d4f3, #e0f7fa);
+            color: #003b6f;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigasi */
+        nav {
+            background-color: #0077b6;
+            padding: 10px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffd166;
+        }
+
+        /* Judul Toko */
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+            color: #023e8a;
+            font-size: 36px;
+        }
+
+        /* Form */
+        form {
+            background-color: rgba(255, 255, 255, 0.9);
+            width: 90%;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        input[type="text"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            resize: vertical;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #0096c7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Produk</a></li>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <h1>KAYLA STORE</h1>
+
+    <form action="" method="POST" enctype="multipart/form-data">
+        <label>Nama:</label><br>
+        <input type="text" name="nama_produk" required><br><br>
+
+        <label>Jenis Topi:</label><br>
+        <select name="kategori" required>
+            <option value="" disabled selected>Pilih Kategori</option>
+            <option value="TOPI BEANIE">TOPI BEANIE</option>
+            <option value="TOPI ADIDAS">TOPI ADIDAS</option>
+            <option value="TOPI FEDORA">TOPI FEDORA</option>
+            <option value="TOPI COWBOY">TOPI COWBOY</option>
+            <option value="TOPI DISTRO">TOPI DISTRO</option>
+            <option value="TOPI TRUCKER">TOPI TRUCKER</option>
+        </select><br><br>
+
+        <label>Ukuran Topi:</label><br>
+        <textarea name="ukuran" required></textarea><br><br>
+
+        <label>Nomor HP:</label><br>
+        <input type="number" name="harga" required><br><br>
+
+        <label>Pesan untuk Penjual:</label><br>
+        <textarea name="pesan" required></textarea><br><br>
+
+        <label>Jumlah Pemesanan:</label><br>
+        <input type="number" name="stok" required><br><br>
+
+        <button type="submit" name="submit">Tambah Produk</button>
+    </form>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Kayla Store | Dibuat oleh Kayla Putri A</p>
+    </footer>
+
+</body>
+</html>
